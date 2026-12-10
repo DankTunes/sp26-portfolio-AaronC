@@ -1,8 +1,14 @@
-Aaron Chin
-Professor Yeo
-MAE 4300
-11 December 2026
-4300 Final Thoughts
+---
+layout: project
+title: 4300 Ethics Paper
+description: i fail ethics if i dont publish this
+technologies: spaghetti
+image: /assets/images/radio-machine-cad.jpg
+---
+
+# 4300 Ethics Paper
+
+## Reflection
 Before MAE 4300, I thought engineering ethics was mostly about deciding what was okay to build. If someone told me they worked on armed drones or nuclear weapons, my first question was whether I thought that kind of work was morally acceptable. A passenger airplane seemed like an easy case because its purpose was to carry people safely. Studying the Boeing 737 MAX throughout this class changed where I start. Now I ask what the engineers said their design would do, who was counting on it to work, and what the engineers did when keeping that promise meant more work.
 If an armed drone causes the lethal effect it was designed for, I can recognize that it performed as intended and still question the decision to build or use it. A passenger airplane makes a different promise. The crashes of Lion Air Flight 610 and Ethiopian Airlines Flight 302 killed 346 people. In both crashes, an erroneous reading from one angle-of-attack sensor triggered the Maneuvering Characteristics Augmentation System (MCAS), pitching the nose downward repeatedly. Boeing had obtained FAA agreement to remove references to MCAS from the flight crew operations manual. That left pilots responsible for handling a failure involving a system their manual never explained (House Committee on Transportation and Infrastructure 2020, secs. 2, 5).
 The detail that stuck with me was the gap between what Boeing expected pilots to do and what happened in a simulator. Boeing assumed pilots would respond to an unexpected MCAS activation within four seconds. In an early simulator test, one of its own test pilots took more than ten seconds (House Committee on Transportation and Infrastructure 2020, 111–113). If my team’s design depended on a four-second response, that result would make me question the safety analysis. I would want to run the test again with the other warnings a crew would face and give the full results to the people responsible for certification and training. Following through could mean revising the software, changing the training, or pushing back a delivery date. That extra work is part of being accountable for safe flight.
@@ -11,12 +17,5 @@ The changes required before the MAX returned to service show what that extra wor
 I used to picture a hard ethical decision as choosing whether to take a job at a weapons manufacturer. Now I can picture it happening in an ordinary design review when everyone wants to move on and I know we need another test. The National Society of Professional Engineers puts public safety first. Its code also calls for engineers to alert their employer or client and, when appropriate, other authorities if their judgment is overruled and life or property is in danger (2019, secs. I.1, II.1.a). In my own work, that could mean writing down a concern, bringing it up again, or telling a manager that a delivery needs to wait. I want to be willing to make that call while there is still time for it to protect someone.
 
 
-
-
-
-
-
-References
-Federal Aviation Administration. 2020. Summary of the FAA’s Review of the Boeing 737 MAX. 
-House Committee on Transportation and Infrastructure. 2020. The Design, Development & Certification of the Boeing 737 MAX. Final Committee Report.
-National Society of Professional Engineers. 2019. Code of Ethics for Engineers.
+## Homework PDF
+[View PDF](assets/4300_Final_Paper.pdf)
