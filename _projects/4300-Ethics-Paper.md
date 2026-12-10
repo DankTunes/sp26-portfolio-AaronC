@@ -18,4 +18,4 @@ I used to picture a hard ethical decision as choosing whether to take a job at a
 
 
 ## Homework PDF
-[View PDF](assets/4300_Final_Paper.pdf)
+[View PDF](assets/4300 Final Paper.pdf)
