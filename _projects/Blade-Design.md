@@ -1,6 +1,6 @@
 ---
 layout: project
-title: 4300 Ethics Paper
+title: Blade Design
 description: i fail fluid-thermo if i dont publish this
 technologies: spaghetti
 image: /assets/images/radio-machine-cad.jpg
